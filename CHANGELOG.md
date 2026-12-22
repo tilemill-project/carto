@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.2.1
+
+* Fixed `jsonToXML` building attribute values with unescaped string
+  concatenation. A layer's `srs` set from a shapefile's WKT (which is
+  full of double quotes, by WKT's own syntax) corrupted the generated
+  `<Layer>` tag, and Mapnik's XML parser would then fail partway
+  through with `expected = at line N`. Same risk for any attribute
+  value containing `&`, `<`, `>`, or `"`.
+
 ## 1.2.0
 
 * Update dependencies

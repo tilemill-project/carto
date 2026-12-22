@@ -1,16 +1,14 @@
 {
   "name": "carto",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "description": "Mapnik Stylesheet Compiler",
-  "url": "https://github.com/mapbox/carto",
+  "url": "https://github.com/tilemill-project/carto",
   "repository": {
     "type": "git",
-    "url": "http://github.com/mapbox/carto.git"
+    "url": "https://github.com/tilemill-project/carto.git"
   },
   "author": {
-    "name": "Mapbox",
-    "url": "http://mapbox.com/",
-    "email": "info@mapbox.com"
+    "name": "Mapbox"
   },
   "keywords": [
     "mapnik",

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE Map[]>
+<Map srs="+proj=longlat +ellps=WGS84 +datum=WGS84 +no_defs">
+  <Style filter-mode="first" name="data">
+    <Rule>
+      <PolygonSymbolizer fill="#ff0000" />
+    </Rule>
+  </Style>
+  <Layer name="data" srs="GEOGCS[&quot;GCS_WGS_1984&quot;,DATUM[&quot;D_WGS_1984&quot;,SPHEROID[&quot;WGS_1984&quot;,6378137,298.257223563]],PRIMEM[&quot;Greenwich&quot;,0],UNIT[&quot;Degree&quot;,0.017453292519943295]]">
+    <StyleName><![CDATA[data]]></StyleName>
+    <Datasource>
+      <Parameter name="file"><![CDATA[[absolute path]]]></Parameter>
+      <Parameter name="type"><![CDATA[shape]]></Parameter>
+    </Datasource>
+  </Layer>
+</Map>
